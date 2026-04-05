@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# Project Specific
+Python-Server/chrome_data/
+Python-Server/chrome_profile/
+*.csv
+*.log
+
+# Sensitive Info
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Chrome Extension / IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+node_modules/
